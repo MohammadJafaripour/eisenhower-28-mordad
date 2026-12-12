@@ -1,0 +1,179 @@
+{
+  "width": 720,
+  "height": 720,
+  "fps": 24,
+  "duration_frames": 5220,
+  "audio": "audio/final-mix.m4a",
+  "shots": [
+    {
+      "file": "shots/01-narrator-opening.mp4",
+      "title": "آغاز با راوی",
+      "frames": 168
+    },
+    {
+      "file": "shots/02-opening-title.mp4",
+      "title": "صفحهٔ عنوان",
+      "frames": 216
+    },
+    {
+      "file": "shots/03-eisenhower-wartime.mp4",
+      "title": "پرترهٔ آیزنهاور در جنگ جهانی دوم",
+      "frames": 180
+    },
+    {
+      "file": "shots/04-normandy-landing.mp4",
+      "title": "بازسازی فرود در نرماندی",
+      "frames": 190
+    },
+    {
+      "file": "shots/05-normandy-map.mp4",
+      "title": "نقشهٔ نرماندی",
+      "frames": 208
+    },
+    {
+      "file": "shots/06-nato-founders.mp4",
+      "title": "نقشهٔ دوازده عضو بنیان‌گذار ناتو",
+      "frames": 358
+    },
+    {
+      "file": "shots/07-eisenhower-inauguration.mp4",
+      "title": "سوگند ریاست‌جمهوری آیزنهاور",
+      "frames": 130
+    },
+    {
+      "file": "shots/08-korean-armistice.mp4",
+      "title": "امضای آتش‌بس کره",
+      "frames": 175
+    },
+    {
+      "file": "shots/09-churchill-eisenhower.mp4",
+      "title": "دیدار چرچیل و آیزنهاور در برمودا",
+      "frames": 175
+    },
+    {
+      "file": "shots/10-mossadegh.mp4",
+      "title": "معرفی محمد مصدق",
+      "frames": 154
+    },
+    {
+      "file": "shots/11-abadan-refinery.mp4",
+      "title": "نمای پالایشگاه آبادان",
+      "frames": 86
+    },
+    {
+      "file": "shots/12-tabriz-1941.mp4",
+      "title": "بازسازی عکس حضور نیروهای شوروی در تبریز",
+      "frames": 144
+    },
+    {
+      "file": "shots/13-ajax-folder.mp4",
+      "title": "نمای متحرک پوشهٔ آژاکس",
+      "frames": 156
+    },
+    {
+      "file": "shots/14-ajax-dossier.mp4",
+      "title": "معرفی عملیات TPAJAX",
+      "frames": 156
+    },
+    {
+      "file": "shots/15-tehran-demonstration.mp4",
+      "title": "تظاهرات خیابانی تهران",
+      "frames": 216
+    },
+    {
+      "file": "shots/16-mossadegh-zahedi.mp4",
+      "title": "سقوط دولت مصدق و نخست‌وزیری زاهدی",
+      "frames": 288
+    },
+    {
+      "file": "shots/17-narrator-matrix.mp4",
+      "title": "معرفی ماتریس با راوی",
+      "frames": 216
+    },
+    {
+      "file": "shots/18-matrix-axes.mp4",
+      "title": "ماتریس با محورهای اهمیت و فوریت",
+      "frames": 279
+    },
+    {
+      "file": "shots/19-matrix-do.mp4",
+      "title": "خانهٔ انجام بده",
+      "frames": 109
+    },
+    {
+      "file": "shots/20-matrix-schedule.mp4",
+      "title": "خانهٔ برنامه‌ریزی کن",
+      "frames": 116
+    },
+    {
+      "file": "shots/21-matrix-delegate.mp4",
+      "title": "خانهٔ واگذار کن",
+      "frames": 115
+    },
+    {
+      "file": "shots/22-matrix-delete.mp4",
+      "title": "خانهٔ حذف کن",
+      "frames": 113
+    },
+    {
+      "file": "shots/23-narrator-analysis.mp4",
+      "title": "ورود راوی به مثال‌های تاریخی",
+      "frames": 144
+    },
+    {
+      "file": "shots/24-historical-matrix.mp4",
+      "title": "ماتریس برای بررسی تصمیم‌ها در سال ۱۹۵۳",
+      "frames": 34
+    },
+    {
+      "file": "shots/25-historical-do.mp4",
+      "title": "مثال کار مهم و فوری",
+      "frames": 72
+    },
+    {
+      "file": "shots/26-tudeh-meeting.mp4",
+      "title": "نگرانی از نفوذ شوروی و تصویر گردهمایی حزب توده",
+      "frames": 146
+    },
+    {
+      "file": "shots/27-historical-schedule.mp4",
+      "title": "مثال کار مهم و غیرفوری",
+      "frames": 60
+    },
+    {
+      "file": "shots/28-abadan-oil-delegation.mp4",
+      "title": "ملی شدن صنعت نفت و تصویر هیئت شرکت ملی نفت در آبادان",
+      "frames": 114
+    },
+    {
+      "file": "shots/29-historical-delegate.mp4",
+      "title": "مثال واگذاری",
+      "frames": 66
+    },
+    {
+      "file": "shots/30-ajax-assignment.mp4",
+      "title": "واگذاری اجرای بخش آمریکایی عملیات آژاکس",
+      "frames": 122
+    },
+    {
+      "file": "shots/31-historical-delete.mp4",
+      "title": "مثال حذف",
+      "frames": 68
+    },
+    {
+      "file": "shots/32-declined-aid.mp4",
+      "title": "کنار گذاشتن گزینهٔ کمک اقتصادی بیشتر",
+      "frames": 134
+    },
+    {
+      "file": "shots/33-narrator-closing.mp4",
+      "title": "پرسش‌های پایانی راوی",
+      "frames": 156
+    },
+    {
+      "file": "shots/34-closing-credits.mp4",
+      "title": "صفحهٔ منابع و جملهٔ پایانی",
+      "frames": 156
+    }
+  ]
+}
